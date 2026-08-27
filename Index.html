@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vincent Nicol — Aerospace Supply Chain & Quality Manager | International</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root{
+  --navy:#132238; --navy-soft:#1c3350; --gold:#FDBF2D; --gold-dark:#a3781f;
+  --paper:#fbfaf7; --ink:#1c2024; --slate:#5a6270; --line:#e3ded0;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'IBM Plex Sans',sans-serif;color:var(--ink);background:var(--paper);}
+
+/* ---------- NAV ---------- */
+nav{position:sticky;top:0;z-index:50;background:var(--navy);display:flex;align-items:center;
+  justify-content:space-between;padding:14px 6vw;}
+nav .logo{font-family:'Space Grotesk';font-weight:700;color:#fff;font-size:15px;letter-spacing:.5px;}
+nav .logo span{color:var(--gold);}
+nav ul{list-style:none;display:flex;}
+nav ul li{margin-left:24px;}
+nav ul li:first-child{margin-left:0;}
+nav a{color:#c7cfd9;text-decoration:none;font-size:11.5px;letter-spacing:.5px;text-transform:uppercase;font-family:'IBM Plex Mono';
+  transition:color .2s;}
+nav a:hover{color:var(--gold);}
+
+/* ---------- HERO ---------- */
+.hero{background:var(--navy);color:#fff;padding:56px 6vw 44px;display:flex;align-items:center;gap:40px;flex-wrap:wrap;
+  position:relative;overflow:hidden;}
+.hero::before{content:"";position:absolute;inset:0;
+  background-image:repeating-linear-gradient(90deg, rgba(253,191,45,0.04) 0 1px, transparent 1px 42px);}
+.hero-photo{width:130px;height:130px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);padding:5px;
+  position:relative;z-index:1;flex-shrink:0;}
+.hero-text{position:relative;z-index:1;flex:1;min-width:280px;}
+.hero-text .eyebrow{font-family:'IBM Plex Mono';font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:10px;}
+.hero-text h1{font-family:'Space Grotesk';font-size:clamp(28px,5vw,42px);font-weight:800;line-height:1.05;}
+.hero-text .role{font-size:15px;font-weight:600;color:var(--gold);margin-top:8px;}
+.hero-text p.pitch{margin-top:12px;font-size:13.5px;line-height:1.6;color:#c7cfd9;max-width:600px;}
+.hero-links{margin-top:18px;display:flex;flex-wrap:wrap;}
+.hero-links a{font-family:'IBM Plex Mono';font-size:11.5px;color:var(--navy);background:var(--gold);
+  padding:8px 16px;border-radius:3px;text-decoration:none;font-weight:600;transition:opacity .2s;margin:0 10px 8px 0;}
+.hero-links a.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);}
+.hero-links a:hover{opacity:.85;}
+
+/* ---------- STATS ---------- */
+.stats{display:flex;background:#f1efe6;border-bottom:2px solid var(--gold);flex-wrap:wrap;}
+.stats .s{flex:1;min-width:150px;text-align:center;padding:20px 12px;border-right:1px solid var(--line);}
+.stats .s:last-child{border-right:none;}
+.stats .s .num{font-family:'Space Grotesk';font-weight:800;font-size:26px;color:var(--navy);}
+.stats .s .num span{color:var(--gold-dark);}
+.stats .s .lbl{font-family:'IBM Plex Mono';font-size:8.5px;letter-spacing:1px;text-transform:uppercase;color:var(--slate);margin-top:4px;}
+
+/* ---------- SECTIONS ---------- */
+section{padding:50px 6vw;max-width:1080px;margin:0 auto;}
+.intro-line{font-size:13.5px;color:var(--slate);max-width:700px;margin-bottom:26px;line-height:1.6;}
+h2.sec-title{font-family:'Space Grotesk';font-size:13.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#fff;
+  background:var(--navy);display:inline-block;padding:8px 18px;border-left:5px solid var(--gold);margin-bottom:8px;}
+
+/* ---------- CASE STUDIES ---------- */
+.case{background:#fff;border:1px solid var(--line);border-radius:6px;margin-bottom:28px;overflow:hidden;
+  box-shadow:0 2px 10px rgba(19,34,56,.05);}
+.case-head{background:var(--navy-soft);color:#fff;padding:18px 24px;display:flex;justify-content:space-between;
+  align-items:flex-start;flex-wrap:wrap;gap:10px;}
+.case-head .tag{font-family:'IBM Plex Mono';font-size:9.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);margin-bottom:5px;}
+.case-head h3{font-family:'Space Grotesk';font-size:19px;font-weight:700;}
+.case-head .ctx{font-size:11.5px;color:#b7c0cc;margin-top:4px;max-width:520px;line-height:1.5;}
+.case-head .result-badge{font-family:'IBM Plex Mono';font-size:11px;background:var(--gold);color:var(--navy);
+  padding:8px 14px;border-radius:4px;font-weight:700;text-align:center;white-space:nowrap;}
+.case-body{padding:22px 24px 24px;}
+.steps{display:flex;gap:16px;flex-wrap:wrap;}
+.step{flex:1;min-width:220px;}
+.step .stepno{font-family:'Space Grotesk';font-weight:800;font-size:22px;color:var(--line);margin-bottom:4px;}
+.step h4{font-family:'Space Grotesk';font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;color:var(--gold-dark);margin-bottom:6px;}
+.step p, .step ul{font-size:12px;line-height:1.55;color:#333a42;}
+.step ul{list-style:none;}
+.step li{padding-left:12px;position:relative;margin-bottom:4px;}
+.step li::before{content:"▪";position:absolute;left:0;color:var(--gold-dark);font-size:8px;top:4px;}
+.case-footer{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-size:11.5px;color:var(--slate);font-style:italic;}
+
+/* ---------- METHOD ---------- */
+.method-grid{display:flex;gap:20px;flex-wrap:wrap;}
+.method-card{flex:1;min-width:230px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:20px 22px;}
+.method-card .num{font-family:'Space Grotesk';font-weight:800;font-size:24px;color:var(--gold-dark);margin-bottom:6px;}
+.method-card h4{font-family:'Space Grotesk';font-size:14px;font-weight:600;color:var(--navy);margin-bottom:8px;}
+.method-card p{font-size:12.5px;line-height:1.6;color:#333a42;}
+
+/* ---------- TOOLKIT DEEP DIVE ---------- */
+.tool-row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:flex-start;flex-wrap:wrap;}
+.tool-row:last-child{border-bottom:none;}
+.tool-name{font-family:'IBM Plex Mono';font-weight:600;font-size:12.5px;color:var(--navy);background:#f1efe6;
+  padding:5px 12px;border-radius:4px;white-space:nowrap;flex-shrink:0;min-width:140px;text-align:center;}
+.tool-desc{font-size:12.5px;line-height:1.55;color:#333a42;flex:1;min-width:240px;}
+
+/* ---------- TIMELINE (condensed) ---------- */
+.journey{position:relative;padding-left:26px;}
+.journey::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line);}
+.jstep{position:relative;padding-bottom:22px;}
+.jstep:last-child{padding-bottom:0;}
+.jstep::before{content:"";position:absolute;left:-26px;top:2px;width:14px;height:14px;border-radius:50%;
+  background:var(--paper);border:3px solid var(--gold);}
+.jstep .yr{font-family:'IBM Plex Mono';font-size:10px;color:var(--slate);letter-spacing:1px;}
+.jstep h3{font-family:'Space Grotesk';font-size:15px;font-weight:600;color:var(--navy);margin:3px 0 4px;}
+.jstep h3 .org{color:var(--gold-dark);font-weight:500;}
+.jstep p.summary{font-size:12.5px;line-height:1.55;color:#333a42;}
+
+/* ---------- SKILLS GRID ---------- */
+.grid4{display:flex;gap:20px;flex-wrap:wrap;}
+.grid4 .card{flex:1;min-width:210px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);
+  border-radius:4px;padding:18px 20px;}
+.grid4 .card h4{font-family:'IBM Plex Mono';font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold-dark);margin-bottom:10px;}
+.grid4 .card ul{list-style:none;}
+.grid4 .card li{font-size:12.5px;line-height:1.7;color:var(--ink);}
+
+/* ---------- EDUCATION ---------- */
+.edu-item{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);flex-wrap:wrap;gap:6px;}
+.edu-item:last-child{border-bottom:none;}
+.edu-item .school{font-family:'Space Grotesk';font-weight:600;font-size:14px;color:var(--navy);}
+.edu-item .detail{font-size:12px;color:var(--slate);}
+.edu-item .dates{font-family:'IBM Plex Mono';font-size:11px;color:var(--slate);}
+
+/* ---------- FOOTER / CONTACT ---------- */
+footer{background:var(--navy);color:#fff;padding:50px 6vw 34px;text-align:center;}
+footer h2{font-family:'Space Grotesk';font-size:24px;font-weight:700;margin-bottom:10px;}
+footer p{color:#c7cfd9;font-size:13.5px;margin-bottom:22px;}
+footer .contact-row{display:flex;justify-content:center;flex-wrap:wrap;margin-bottom:26px;}
+footer .contact-row a{color:#fff;text-decoration:none;font-family:'IBM Plex Mono';font-size:12.5px;border-bottom:1px solid var(--gold);
+  padding-bottom:2px;margin:0 13px 10px;}
+footer .fine{font-size:10.5px;color:#7c879a;font-family:'IBM Plex Mono';}
+
+@media (max-width:640px){
+  nav ul{display:none;}
+  .hero{padding:44px 6vw 36px;flex-direction:column;text-align:center;}
+  .hero-links{justify-content:center;}
+  section{padding:36px 6vw;}
+  .case-head{flex-direction:column;}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">VINCENT <span>NICOL</span></div>
+  <ul>
+    <li><a href="#profile">Profile</a></li>
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#cases">Case Studies</a></li>
+    <li><a href="#international">International</a></li>
+    <li><a href="#journey">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <div class="hero-text">
+    <div class="eyebrow">International Aerospace Leadership Portfolio</div>
+    <h1>Vincent Nicol</h1>
+    <div class="role">Aerospace Supply Chain &amp; Quality Manager</div>
+    <p class="pitch">I lead complex supplier performance, industrial transformation and crisis-recovery initiatives in aerospace. My work combines operational performance, cross-functional leadership and stakeholder alignment across international environments.</p>
+    <div class="hero-links">
+      <a href="mailto:vincent.nicol@icloud.com">Email me</a>
+      <a href="https://www.linkedin.com/in/vincent-nicol" class="ghost" target="_blank">LinkedIn ↗</a>
+      <a href="#cases" class="ghost">Explore case studies ↓</a>
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="s"><div class="num">€<span>50M</span></div><div class="lbl">Largest supplier scope managed</div></div>
+  <div class="s"><div class="num"><span>14</span></div><div class="lbl">Multicultural MFT led · 2 direct reports</div></div>
+  <div class="s"><div class="num">OTD <span>+20</span>pts</div><div class="lbl">Supplier turnaround in 2 years</div></div>
+  <div class="s"><div class="num"><span>3</span></div><div class="lbl">Supplier portfolios led since 2021</div></div>
+</div>
+
+<section id="profile">
+  <h2 class="sec-title">International Profile</h2>
+  <p class="intro-line">Aerospace manager experienced in supplier performance, industrial transformation and high-stakes crisis recovery, with a strong track record of leading cross-functional teams in multicultural environments.</p>
+  <div class="method-grid">
+    <div class="method-card"><div class="num">01</div><h4>Multicultural Leadership</h4><p>Leading a 14-person cross-functional MFT across France, Germany and Spain, including 2 direct reports.</p></div>
+    <div class="method-card"><div class="num">02</div><h4>International Stakeholders</h4><p>Daily stakeholder management and supplier negotiation in English across an international aerospace environment.</p></div>
+    <div class="method-card"><div class="num">03</div><h4>Industrial Transfers</h4><p>Experience coordinating transfer strategies across supplier networks and international industrial sites, including Morocco.</p></div>
+    <div class="method-card"><div class="num">04</div><h4>Operational Leadership</h4><p>Supplier recovery, performance improvement, industrial continuity and structured crisis management under demanding conditions.</p></div>
+  </div>
+</section>
+
+<section id="expertise">
+  <h2 class="sec-title">Core Expertise</h2>
+  <div class="grid4">
+    <div class="card"><h4>Supply Chain</h4><ul><li>Supplier Performance</li><li>OTD / OTQ Improvement</li><li>Capacity &amp; Ramp-up</li><li>Supplier Recovery</li></ul></div>
+    <div class="card"><h4>Industrial</h4><ul><li>Industrial Transfers</li><li>Industrial Continuity</li><li>Risk Management</li><li>Operational Transformation</li></ul></div>
+    <div class="card"><h4>Quality</h4><ul><li>EN9100</li><li>Quality Assurance Plans</li><li>PFMEA / FAI</li><li>Non-conformity Management</li></ul></div>
+    <div class="card"><h4>Leadership</h4><ul><li>Multicultural Teams</li><li>Cross-functional Leadership</li><li>Stakeholder Negotiation</li><li>Crisis Management</li></ul></div>
+  </div>
+</section>
+
+<section id="cases">
+  <h2 class="sec-title">Case Studies</h2>
+  <p class="intro-line">Three situations that go beyond a CV bullet point — the actual reasoning, obstacles and sequencing behind the results.</p>
+
+  <!-- CASE 1 : FIRE -->
+  <div class="case">
+    <div class="case-head">
+      <div>
+        <div class="tag">Supplier Crisis Recovery — Critical Aerospace Supplier</div>
+        <h3>Maintaining aerospace production continuity after a major supplier fire</h3>
+        <div class="ctx">A major fire destroyed an entire building at a critical supplier, threatening final assembly line (FAL) continuity for months.</div>
+      </div>
+      <div class="result-badge">Zero FAL<br>stoppage</div>
+    </div>
+    <div class="case-body">
+      <div class="steps">
+        <div class="step">
+          <div class="stepno">01</div>
+          <h4>Assess</h4>
+          <ul>
+            <li>Mapped the workshop by impact zone: production means, work-in-progress parts, and raw materials affected by fire or soot</li>
+            <li>Built a zone-by-zone action plan defining what was needed to restart each area</li>
+          </ul>
+        </div>
+        <div class="step">
+          <div class="stepno">02</div>
+          <h4>De-risk</h4>
+          <ul>
+            <li>Ran a risk analysis on machine restart, focused on early-failure risk after fire exposure</li>
+            <li>Identified external industrial partners able to absorb overflow production with compatible equipment</li>
+          </ul>
+        </div>
+        <div class="step">
+          <div class="stepno">03</div>
+          <h4>Stabilize &amp; validate</h4>
+          <ul>
+            <li>Rescheduled non-urgent orders in partnership with the supplier to ease immediate pressure</li>
+            <li>Organized Airbus Helicopters expert visits to formally validate that fire/soot-exposed parts and materials were safe to use</li>
+          </ul>
+        </div>
+      </div>
+      <div class="case-footer">Outcome: 12-month full crisis resolution, OTD impact contained to just 5 points (85%→80%), zero assembly line stoppage.</div>
+    </div>
+  </div>
+
+  <!-- CASE 2 : SUPPLIER TURNAROUND -->
+  <div class="case">
+    <div class="case-head">
+      <div>
+        <div class="tag">Supplier Performance Turnaround — Largest Airframe Supplier</div>
+        <h3>Improving delivery and quality performance during a €30M de-scoping</h3>
+        <div class="ctx">Airbus Helicopters decided to significantly reduce turnover with a key supplier amid a commercial dispute — raising tension with a workforce watching its own work disappear, while performance still had to improve.</div>
+      </div>
+      <div class="result-badge">OTD 30%→50%<br>OTQ 25k→18k ppm</div>
+    </div>
+    <div class="case-body">
+      <div class="steps">
+        <div class="step">
+          <div class="stepno">01</div>
+          <h4>Targeted workshops</h4>
+          <p>Two workshops with clearly defined goals: reduce the WIP of non-conformities, and cut the number of NCs sent to them that weren't actually their responsibility — freeing up their limited analysis capacity for what mattered.</p>
+        </div>
+        <div class="step">
+          <div class="stepno">02</div>
+          <h4>Preparation as the real lever</h4>
+          <p>Heavy upstream prep with internal customers to isolate the truly recurring, high-impact topics. Built a single reference document acting both as meeting minutes and as a "bible" to track which issues were the supplier's responsibility vs. Airbus's — both workshops ran smoothly as a result.</p>
+        </div>
+        <div class="step">
+          <div class="stepno">03</div>
+          <h4>Close the loop</h4>
+          <p>A detailed action plan followed each workshop, tracked and communicated to top management, and closed within the deadlines set.</p>
+        </div>
+      </div>
+      <div class="case-footer">In parallel: drafted a Quality Assurance Plan to resolve a commercial dispute that had frozen a significant volume of order lines — rooted in a historical gap on EN9100 order-review compliance. The QAP framed the non-compliance and bounded the path out of it with a detailed, time-boxed action plan.</div>
+    </div>
+  </div>
+
+  <!-- CASE 3 : TRANSFERS -->
+  <div class="case">
+    <div class="case-head">
+      <div>
+        <div class="tag">Industrial Transformation — Supplier Network</div>
+        <h3>Managing 14 workpackages across two transfer strategies</h3>
+        <div class="ctx">The supplier restructured its own supply chain to stay competitive on non-transferred workpackages and secure business continuity — requiring two different transfer strategies run in parallel.</div>
+      </div>
+      <div class="result-badge">14 WP<br>in parallel</div>
+    </div>
+    <div class="case-body">
+      <div class="steps">
+        <div class="step">
+          <div class="stepno">01</div>
+          <h4>9 WP — Home Site → Offshore Site</h4>
+          <p>Industrially mature workpackages. Risk analysis built on standard PFMEA and First Article Inspection (FAI) methodology — the right level of rigor for a well-understood process moving to a new site.</p>
+        </div>
+        <div class="step">
+          <div class="stepno">02</div>
+          <h4>5 WP — Repatriated to Home Site</h4>
+          <p>Legacy programs with aging industrialization — PFMEA alone wasn't enough. Designed a custom As-Is/To-Be risk analysis template across 4 axes: Documentation, Personnel, Production Tooling, and Bill of Materials.</p>
+        </div>
+        <div class="step">
+          <div class="stepno">03</div>
+          <h4>Governance</h4>
+          <p>Both transfer tracks run under the same Quality Assurance Plan framework used to resolve the supplier commercial dispute — keeping risk methodology and escalation rules consistent across very different transfer profiles.</p>
+        </div>
+      </div>
+      <div class="case-footer">Outcome: two structurally different transfers steered in parallel without a common template being forced onto either — methodology adapted to actual industrial maturity.</div>
+    </div>
+  </div>
+
+</section>
+
+<section id="international">
+  <h2 class="sec-title">International Leadership</h2>
+  <p class="intro-line">Experience working across cultures, functions and industrial organizations — with English as a working language for stakeholder management and supplier negotiations.</p>
+  <div class="method-grid">
+    <div class="method-card"><div class="num">FR</div><h4>France</h4><p>Airbus and Airbus Helicopters environments, supplier management and cross-functional governance.</p></div>
+    <div class="method-card"><div class="num">DE</div><h4>Germany</h4><p>Multicultural MFT collaboration and international stakeholder alignment.</p></div>
+    <div class="method-card"><div class="num">ES</div><h4>Spain</h4><p>Cross-site coordination within a multicultural industrial team.</p></div>
+    <div class="method-card"><div class="num">MA</div><h4>Morocco</h4><p>Supplier qualification and industrial-transfer exposure connected to the Moroccan aerospace ecosystem.</p></div>
+  </div>
+</section>
+
+<section id="method">
+  <h2 class="sec-title">Leadership &amp; Management Approach</h2>
+  <p class="intro-line">Patterns that show up across every crisis or turnaround I've led.</p>
+  <div class="method-grid">
+    <div class="method-card">
+      <div class="num">01</div>
+      <h4>Map before you act</h4>
+      <p>Whether it's a burned-down workshop or a backlog of non-conformities, the first move is always the same: segment the problem into zones or categories before deciding anything — it's what turns a chaotic crisis into a list of solvable sub-problems.</p>
+    </div>
+    <div class="method-card">
+      <div class="num">02</div>
+      <h4>Preparation beats improvisation</h4>
+      <p>The supplier workshops worked because the hard part happened before the room was booked — isolating what was truly recurring and impactful, not what was simply top-of-mind.</p>
+    </div>
+    <div class="method-card">
+      <div class="num">03</div>
+      <h4>Right-size the method</h4>
+      <p>A mature workpackage transfer and a legacy one don't deserve the same risk analysis. I adapt the rigor (PFMEA vs. a custom As-Is/To-Be framework) to the actual industrial maturity of what's being moved.</p>
+    </div>
+    <div class="method-card">
+      <div class="num">04</div>
+      <h4>Frame conflict, don't avoid it</h4>
+      <p>A Quality Assurance Plan isn't paperwork — it's a way to put a bounded, time-boxed frame around a standoff (a commercial dispute, an EN9100 gap) so both sides know exactly how to get out of it.</p>
+    </div>
+  </div>
+</section>
+
+<section id="toolkit">
+  <h2 class="sec-title">Toolkit in Practice</h2>
+  <p class="intro-line">Not just a list of acronyms — how each method actually gets used day to day.</p>
+  <div class="tool-row">
+    <div class="tool-name">PFMEA / FAI</div>
+    <div class="tool-desc">Standard risk methodology for industrially mature workpackage transfers — used on the 9 workpackages moved from the supplier's home site to an offshore site.</div>
+  </div>
+  <div class="tool-row">
+    <div class="tool-name">As-Is / To-Be</div>
+    <div class="tool-desc">Custom risk template built across 4 axes (Documentation, Personnel, Production Tooling, Bill of Materials) for legacy programs with aging industrialization — used when standard PFMEA wasn't granular enough.</div>
+  </div>
+  <div class="tool-row">
+    <div class="tool-name">EN9100 / QAP</div>
+    <div class="tool-desc">Quality Assurance Plans built to frame and resolve non-compliance with the aerospace EN9100 standard — turned a 1,000-order-line commercial freeze into a bounded, actionable recovery plan.</div>
+  </div>
+  <div class="tool-row">
+    <div class="tool-name">SMS</div>
+    <div class="tool-desc">Deployed and trained suppliers on the Safety Management System across the supply chain, to embed aviation safety culture upstream, not just check it at delivery.</div>
+  </div>
+  <div class="tool-row">
+    <div class="tool-name">SAP / NCM / C-SAAM / Qlik Sense</div>
+    <div class="tool-desc">Daily stack for tracking OTD/OTQ performance, non-conformity workflows and capacity/ramp-up planning across supplier panels.</div>
+  </div>
+</section>
+
+<section id="journey">
+  <h2 class="sec-title">Career Journey</h2>
+  <p class="intro-line">The full role-by-role history — for the detailed KPIs, see the CV.</p>
+  <div class="journey">
+    <div class="jstep">
+      <div class="yr">MAR 2021 — PRESENT</div>
+      <h3>Supply Chain and Quality Manager <span class="org">— Airbus Helicopters</span></h3>
+      <p class="summary">Three supplier scopes in succession: a panel of 8 minor suppliers (€5M), a mid-size supplier group (€20M, 2 suppliers incl. one qualified in Morocco), and currently Airbus Helicopters' largest Airframe supplier (€50M), leading a 14-person MFT through an industrial transfer under commercial tension.</p>
+    </div>
+    <div class="jstep">
+      <div class="yr">MAR 2019 — JAN 2021 · 22 MONTHS</div>
+      <h3>Focal Point Suppliers for Cabin A350 <span class="org">— Airbus</span></h3>
+      <p class="summary">Interface between the FAL and 3 A350XWB cabin suppliers, including a cabin systems supplier — brought their invoicing current from a 3-month backlog to monthly, and built a non-conformity recurrence report to anticipate rework and avoid AOG overcosts.</p>
+    </div>
+    <div class="jstep">
+      <div class="yr">DEC 2018 — MAR 2019 · 4 MONTHS</div>
+      <h3>Process Loading/Unloading Beluga XL <span class="org">— Airbus</span></h3>
+      <p class="summary">Risk analysis and impact assessment across Airbus sites, delivering validated proposals accepted at the Broughton and Getafe sites.</p>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="sec-title">Education &amp; Other</h2>
+  <div class="edu-item">
+    <div>
+      <div class="school">ENSIAME</div>
+      <div class="detail">Engineering school — Mechanics Energetics</div>
+    </div>
+    <div class="dates">09/2015 — 03/2018</div>
+  </div>
+  <div class="edu-item">
+    <div>
+      <div class="school">Stanislas Cannes</div>
+      <div class="detail">Classe préparatoire aux grandes écoles, PSI</div>
+    </div>
+    <div class="dates">09/2013 — 06/2015</div>
+  </div>
+  <div class="edu-item">
+    <div>
+      <div class="school">President of association</div>
+      <div class="detail">4L Trophy — biggest humanitarian student rallye in Europe</div>
+    </div>
+    <div class="dates"></div>
+  </div>
+</section>
+
+<footer id="contact">
+  <h2>Ready for the next challenge</h2>
+  <p>Open to international opportunities in Aerospace Supply Chain, Operations, Supplier Performance and Quality — particularly across Asia, Africa and the Middle East.</p>
+  <div class="contact-row">
+    <a href="mailto:vincent.nicol@icloud.com">Contact by email</a>
+    <a href="https://www.linkedin.com/in/vincent-nicol" target="_blank">linkedin.com/in/vincent-nicol</a>
+  </div>
+  <div class="fine">Toulon, France</div>
+</footer>
+
+</body>
+</html>
